@@ -1,0 +1,2 @@
+# MarketEdge Marketing Intelligence
+Synthetic educational dataset supplied with the assignment. Run `pip install -r requirements.txt` then `streamlit run app.py`. For public hosting, upload this folder's contents to a GitHub repository and deploy app.py at https://share.streamlit.io/. Date filter selects campaign start cohorts. Spend is counted once per campaign. See Data & Definitions in the app. This is a dashboard deliverable, not the separate SQL script, notebook or recommendation one-pager required by the case study.
